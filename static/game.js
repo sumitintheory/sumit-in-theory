@@ -380,7 +380,7 @@ function drawHero() {
     if(player.invincible>0 && frame%8<4) return;
 
     ctx.save();
-    ctx.translate(player.x-camera+player.w/2,player.y);
+   ctx.translate(player.x+player.w/2,player.y);
     ctx.scale(player.facing,1);
 
     const moving=Math.abs(player.vx)>0;
