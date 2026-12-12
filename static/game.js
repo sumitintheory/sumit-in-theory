@@ -26,17 +26,14 @@ const player = {
 };
 
 const platforms = [
-    {x:0,y:500,w:650,h:100},
-    {x:760,y:445,w:220,h:30},
-    {x:1080,y:385,w:220,h:30},
-    {x:1400,y:455,w:260,h:30},
-    {x:1760,y:390,w:220,h:30},
-    {x:2100,y:470,w:300,h:30},
-    {x:2500,y:405,w:220,h:30},
-    {x:2830,y:340,w:230,h:30},
-    {x:3160,y:420,w:260,h:30},
-    {x:3520,y:350,w:230,h:30},
-    {x:3850,y:500,w:350,h:100}
+    {x:0,y:500,w:850,h:100},
+    {x:850,y:500,w:450,h:100},
+    {x:1300,y:500,w:450,h:100},
+    {x:1750,y:500,w:450,h:100},
+    {x:2200,y:500,w:450,h:100},
+    {x:2650,y:500,w:450,h:100},
+    {x:3100,y:500,w:450,h:100},
+    {x:3550,y:500,w:650,h:100}
 ];
 
 const coins = [];
@@ -249,7 +246,7 @@ function update() {
 
     if (player.invincible > 0) player.invincible--;
 
-    camera = Math.max(0,Math.min(worldWidth-W,player.x-350));
+  camera = Math.max(0, Math.min(worldWidth - W, player.x - 250));
 
     if (player.x > 3970) {
         won = true;
