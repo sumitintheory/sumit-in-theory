@@ -454,7 +454,7 @@ function drawHero() {
 }
 
 function drawFinish() {
-    const x=4050-camera;
+  const x=4050;
     ctx.fillStyle="#fff";
     ctx.fillRect(x,340,8,160);
 
